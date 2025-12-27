@@ -1,0 +1,21 @@
+Product,Units_Sold,Unit_Price,Region,Date
+Laptop,25,750,North,2025-01-05
+Smartphone,60,450,South,2025-01-06
+Headphones,120,35,East,2025-01-07
+Tablet,40,300,West,2025-01-08
+Smartwatch,30,200,North,2025-01-09
+Camera,18,650,,2025-01-10
+Bluetooth Speaker,90,80,East,2025-01-11
+Monitor,22,,West,2025-01-12
+Keyboard,150,25,North,2025-01-13
+Mouse,200,15,South,2025-01-14
+Printer,12,400,East,2025-01-15
+Gaming Console,35,500,West,2025-01-16
+External Hard Drive,50,120,North,2025-01-17
+Router,70,90,South,2025-01-18
+Drone,10,900,East,2025-01-19
+Tablet,40,300,West,2025-01-08
+VR Headset,20,350,North,2025-01-21
+Power Bank,180,30,South,2025-01-22
+Microphone,65,110,East,2025-01-23
+Smart TV,28,850,West,2025-01-24

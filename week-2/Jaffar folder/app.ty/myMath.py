@@ -1,0 +1,12 @@
+def add(a,b):
+    return a+b
+def sub(a,b):
+    return a-b
+def multy(a,b):
+    return a*b
+def division(a,b):
+    return a/b
+def pow(a,b):
+    return a**b
+def remainder(a,b):
+    return a%b
